@@ -1,0 +1,16 @@
+{
+  "name": "learning-typescript",
+  "version": "1.0.0",
+  "description": "Repositório de estudos e exercícios de TypeScript com NodeJS",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.0.0",
+    "typescript": "^5.0.0"
+  }
+}
